@@ -1,0 +1,213 @@
+.simulation-hud {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 380px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: 'Inter', sans-serif;
+}
+
+.simulation-hud.narrative-mode {
+    padding: 24px;
+    width: 420px;
+}
+
+.hud-metric-row {
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.hud-metric {
+    display: flex;
+    flex-direction: column;
+}
+
+.hud-metric .label {
+    font-size: 0.7rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 2px;
+}
+
+.hud-metric .value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+.hud-metric.large .value {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.hud-metric .highlight { color: #60a5fa; }
+.hud-metric .success { color: #4ade80; }
+.hud-metric .danger { color: #f87171; }
+
+.story-insight h2 {
+    font-size: 1.5rem;
+    color: white;
+    margin: 4px 0 12px;
+}
+
+.large-desc {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--slate-200);
+}
+
+.step-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #3b82f6;
+    letter-spacing: 0.1em;
+}
+
+.impact-cards {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.impact-card {
+    background: rgba(255,255,255,0.05);
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.impact-card .icon { font-size: 1.5rem; }
+.impact-card strong { display: block; font-size: 0.9rem; }
+.impact-card span { font-size: 0.75rem; color: var(--slate-400); }
+
+.simplicity-card {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+.hud-algo-panel h3 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: var(--slate-300);
+}
+
+.decision-log {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+.log-entry {
+    background: rgba(255, 255, 255, 0.03);
+    border-left: 3px solid var(--slate-500);
+    padding: 8px 12px;
+    font-size: 0.75rem;
+    color: var(--slate-300);
+    animation: slideIn 0.3s ease-out;
+}
+
+.log-entry.success { border-color: #10b981; }
+.log-entry.info { border-color: #3b82f6; }
+.log-entry.warning { border-color: #f59e0b; }
+
+@keyframes slideIn {
+    from { transform: translateX(-10px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.hud-algo-panel, .hud-math-card {
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.hud-algo-panel h3, .hud-math-card h3 {
+    margin: 0 0 15px 0;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #f8fafc;
+}
+
+.step-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.step-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 0.65rem;
+    font-weight: 700;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.step-card h4 {
+    margin: 5px 0;
+    font-size: 0.95rem;
+    color: #60a5fa;
+}
+
+.step-card p {
+    margin: 5px 0 0 0;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #94a3b8;
+}
+
+.algo-box {
+    font-size: 0.75rem;
+    color: #cbd5e1;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+}
+
+.algo-box strong { color: #f8fafc; }
+
+.hud-math-card .formula {
+    background: #0f172a;
+    padding: 10px;
+    border-radius: 6px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    color: #4ade80;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.math-comment {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.4;
+}
